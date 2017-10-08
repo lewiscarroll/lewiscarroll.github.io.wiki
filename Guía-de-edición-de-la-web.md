@@ -14,4 +14,4 @@ Básicamente existen dos tipos de contenido, los **posts** y las **páginas**.
 - Las páginas están sueltas en el directorio principal de la web.
 Todo archivo, tanto las páginas como los posts, tiene una cabecera donde va la información de la publicación. Es importante rellenar esta cabecera para evitar posibles errores...
 
-[Aquí]() he puesto más detalladamente la información sobre como se estructuran los archivos de posts y páginas.
+[Aquí](https://github.com/lewiscarroll/lewiscarroll.github.io/wiki/Estructura-de-los-archivos) he puesto más detalladamente la información sobre como se estructuran los archivos de posts y páginas.
