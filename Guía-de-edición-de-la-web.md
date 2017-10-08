@@ -12,5 +12,6 @@ Una vez editado, en la parte inferior de la página, donde pone _Commit changes_
 Básicamente existen dos tipos de contenido, los **posts** y las **páginas**.
 - Los posts están en la carpeta `_posts`. Si añades un archivo nuevo (debe tener el debido nombre de archivo para que el sistema lo reconozca) en dicha carpeta, el sistema añadirá automaticamente el post a la página.
 - Las páginas están sueltas en el directorio principal de la web.
-Todo archivo, tanto las páginas como los posts, tiene una cabecera donde va la información de la publicación. Es importante rellenar esta cabecera para evitar posibles errores...  
-Aquí he puesto más detalladamente la información sobre como se estructuran los archivos de posts y páginas.
+Todo archivo, tanto las páginas como los posts, tiene una cabecera donde va la información de la publicación. Es importante rellenar esta cabecera para evitar posibles errores...
+
+[Aquí]() he puesto más detalladamente la información sobre como se estructuran los archivos de posts y páginas.
