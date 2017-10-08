@@ -5,9 +5,8 @@ Por eso he subido esta misma página a la web, de modo que puedas ver como queda
 
 Para que las páginas y posts tengan un estilo coherente, vamos a intentar utilizar todos masomenos los mismos estilos:
 
-# Texto
-Para introducir una palabra en negrita la rodearemos por `**`, para introducir una itálica la rodeamos por `_`:  
-**`**negrita**`** _`_itálica_`_
+# Texto (formatos básicos)
+Para introducir una palabra en negrita la rodearemos por `**`, para introducir una itálica la rodeamos por `_`, ejemplos: **`**negrita**`** _`_itálica_`_. Para insertar un salto de línea en un párrafo, acaba la línea con dos espacios.
 
 # Hipervínculos
 Para introducir un [link]() usa la siguiente estructura:  
@@ -36,6 +35,11 @@ Existen dos tipos de listas, las numeradas y las no numeradas. Para introducir u
 # Citas (indentados)
 Si quieres introducir una cita, o un texto indentado, pon un `>` delante del párrafo:
 > `> Cita`
-  
+
+# Vídeos
+Para introducir un vídeo (tanto de youtube como de vímeo) copia el código de embeding desde la página del video e insertalo en el archivo que estés editando. Para que se vea bien en todos los dispositivos es importante rodear el código que has copiado por el siguiente código:  
+`<div class="videoWrapper">`  
+`    Código del vídeo`  
+`</div>`
   
 Referencia: [http://www.jekyllnow.com/Markdown-Style-Guide/](http://www.jekyllnow.com/Markdown-Style-Guide/)
